@@ -1,72 +1,54 @@
 # QA Weekly Report
 
-The QA team's weekly activity: hours per person and project, testing hours, and bug counts.
+The QA team's weekly activity: hours per person and project, testing hours and bug counts, with a day-by-day list of recent activity.
 
 **Site:** https://dandanica.github.io/qa-weekly-report/
 
-This repo only holds the published site (`index.html`, `data.js`). It is updated by Danica's weekly run and shows numbers only, never task titles.
+## How it works
 
-## For Angelica: send your week (Windows)
+Each QA runs one file a day on their own computer, using their own ESS login (a `.env` file that never leaves that computer). It reads ESS (read-only), then adds that person's numbers to this repo under `slices/`. Then it rebuilds `data.js` from everyone's numbers, and the site updates about a minute later. Nobody exports, sends or imports files.
 
-Your ESS password stays on your computer. The export only reads ESS (it never adds or changes anything), saves your week to one file, and you send that file to Danica.
+Only numbers are published: hours per day and project with generic labels such as "other testing". Task titles, descriptions and ticket numbers never leave the QA's computer.
 
-You need the file **`qa-weekly-export.zip`**. Ask Danica for it (it is not stored in this public repo).
+| Folder / file | What it is |
+|---|---|
+| `slices/<monday>/<person>.json` | One person's ESS hours for the week (generic labels, no titles) |
+| `slices/<monday>/github-<person>.json` | GitHub counts (bugs opened/verified, PRs, reviews) |
+| `data.js`, `index.html` | The site. `data.js` is rebuilt on every run, so don't edit it by hand. |
 
-### One-time setup (about 10 minutes)
+## For Angelica (Windows)
 
-1. Unzip it, for example to `C:\Users\<your name>\qa-weekly-export`.
-2. Install **Python 3.10 or newer** from https://www.python.org/downloads/. On the first screen tick **"Add python.exe to PATH"**, then Install.
-3. Open the unzipped folder in File Explorer, click the address bar, type `cmd` and press Enter. A Command Prompt opens in that folder.
-4. Run these two commands, one at a time (the second downloads a browser the tool uses, about 150 MB):
+Ask Danica for **`qa-weekly-export.zip`** (it is not stored in this public repo). Then follow `SETUP-WINDOWS.md` inside it. In short:
+
+1. Install Python 3.10+ (tick "Add python.exe to PATH") and Git for Windows.
+2. Unzip, open a Command Prompt in the folder, then run:
    ```
    py -m pip install playwright
    py -m playwright install chromium
-   ```
-5. Add your ESS login:
-   ```
    copy env.example.txt .env
    notepad .env
    ```
-   Type your ESS email after `ESS_EMAIL=` and your password after `ESS_PASSWORD=`. The ESS address is already filled in. Save and close. **Never send or share the `.env` file.**
+   Put your ESS email and password in `.env`. Never share that file.
+3. Accept the collaborator invitation, then get the site copy (a GitHub sign-in opens the first time):
+   ```
+   git clone https://github.com/DanDanica/qa-weekly-report "%USERPROFILE%\qa-weekly-site"
+   git config --global user.name "Angelica"
+   git config --global user.email "your GitHub email"
+   ```
+4. **Every day:** double-click `run-daily.bat`. It ends with `Published: ...`.
+5. Optional, to run by itself every weekday at 8 pm:
+   ```
+   schtasks /Create /TN "QA daily update" /SC WEEKLY /D MON,TUE,WED,THU,FRI /ST 20:00 /TR "\"%CD%\run-daily.bat\" auto"
+   ```
 
-### Every Friday, after your ESS entries for the week are in
+## For Danica (Mac)
 
-Double-click **`run-weekly.bat`**, or in the Command Prompt run:
-
-```
-py export_my_week.py
-```
-
-For an earlier week (the date must be a Monday):
-
-```
-py export_my_week.py --week-start 2026-11-23
-```
-
-When it says "Done", it prints the file to send:
-
-```
-output\2026-11-30\angelica.json
-```
-
-Send that one file to Danica (company chat or email, not a group channel, because it contains your task titles).
-
-### If something goes wrong
-
-| Message | Fix |
-|---|---|
-| `py is not recognized` | Reinstall Python and tick "Add python.exe to PATH". |
-| `ESS login failed` | Check the email and password in `.env`. |
-| `week_start must be a Monday` | Use a Monday date after `--week-start`. |
-| Anything else | Send Danica a screenshot. The tool never prints your password. |
-
-## For Danica: add her file and publish
-
-From the tool folder on your Mac:
+Runs by itself every weekday at 8 pm and Saturday at 9 am (`scripts/daily.sh`, installed with `scripts/install_schedule.sh`). To run it now:
 
 ```
-python3 -m qa_report.import_week ~/Downloads/angelica.json   # checks the file, then adds it
-./scripts/friday.sh                                           # reads ESS and GitHub, rebuilds, publishes
+cd ~/qa-weekly-report && ./scripts/daily.sh
 ```
 
-The import refuses anything that is not a valid week export. Angelica's GitHub numbers need nothing from her: her username goes in `config.json` and the Mac reads them.
+It also collects GitHub numbers for both QAs, using the GitHub CLI login on that Mac.
+
+The folder `~/qa-weekly-site` is a dedicated copy of this repo. It is reset to GitHub on every run, so don't keep other work in it.
