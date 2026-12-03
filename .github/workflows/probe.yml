@@ -1,0 +1,12 @@
+name: ESS reachability probe
+on: workflow_dispatch
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Can GitHub's servers open the ESS login page?
+        env:
+          ESS_BASE_URL: ${{ secrets.ESS_BASE_URL }}
+        run: |
+          code=$(curl -s -o /dev/null -m 25 -w '%{http_code}' "$ESS_BASE_URL/login") || code="no-connection"
+          echo "login page status: $code"
