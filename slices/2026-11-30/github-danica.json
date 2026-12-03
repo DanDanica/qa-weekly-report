@@ -1,0 +1,32 @@
+{
+ "fetched_at": "2026-12-03T11:05:16Z",
+ "person": "danica",
+ "sections": [
+  {
+   "daily": {
+    "2026-12-01": {
+     "Other tickets": 1
+    },
+    "2026-12-03": {
+     "Bugs opened": 2,
+     "Bugs verified": 7,
+     "Other tickets": 1
+    }
+   },
+   "metrics": {
+    "Bugs opened": 2,
+    "Bugs verified": 7,
+    "Comments": 9,
+    "Commits": 0,
+    "Issues closed (involved)": 10,
+    "Issues opened": 4,
+    "PR reviews": 0,
+    "PRs merged": 0,
+    "PRs opened": 0
+   },
+   "note": "",
+   "title": "CAEA"
+  }
+ ],
+ "week_start": "2026-11-30"
+}
