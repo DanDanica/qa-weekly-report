@@ -51,6 +51,16 @@
   .chart svg { display: block; width: 100%; height: auto; }
   .legend { display: flex; gap: 16px; font-size: 12px; color: var(--muted); margin-bottom: 8px; }
   .legend i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 6px; vertical-align: -1px; }
+  .days { display: flex; flex-direction: column; gap: 10px; }
+  .day { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 12px 16px; display: grid; grid-template-columns: 110px 1fr; gap: 4px 16px; }
+  .day h3 { margin: 0; font-size: 14px; font-weight: 600; }
+  .day .none { color: var(--muted); }
+  .day .who { margin: 0 0 8px; }
+  .day .who:last-child { margin-bottom: 0; }
+  .day .who b { font-weight: 600; }
+  .day .who span { color: var(--muted); }
+  .day ul { margin: 2px 0 0; padding-left: 18px; }
+  @media (max-width: 560px) { .day { grid-template-columns: 1fr; } }
   details { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 10px 14px; margin-bottom: 8px; }
   summary { cursor: pointer; font-weight: 600; }
   details ul { margin: 8px 0 4px; padding-left: 18px; }
@@ -76,6 +86,11 @@
   </header>
 
   <section class="tiles" id="tiles" aria-label="Totals for the week"></section>
+
+  <section id="days-section">
+    <h2>Recent activity</h2>
+    <div class="days" id="days"></div>
+  </section>
 
   <section>
     <h2>Projects</h2>
@@ -147,6 +162,24 @@
       const lines = details[name] || [];
       if (lines.length) li.append(el('ul', { className: 'brief-detail' }, ...lines.map((l) => el('li', { textContent: l }))));
       return li;
+    }));
+  }
+
+  function drawDays(w) {
+    const box = $('days');
+    const days = (w.summary && w.summary.days) || [];
+    $('days-section').hidden = !days.length;
+    box.replaceChildren(...days.map((d) => {
+      const right = el('div');
+      const names = Object.keys(d.people);
+      if (!names.length) right.append(el('span', { className: 'none', textContent: 'No entries recorded.' }));
+      names.forEach((n) => {
+        const info = d.people[n];
+        const who = el('div', { className: 'who' }, el('b', { textContent: n }), info.hours ? el('span', { textContent: ` · ${fmtNum(info.hours)} h` }) : '');
+        who.append(el('ul', {}, ...info.lines.map((l) => el('li', { textContent: l }))));
+        right.append(who);
+      });
+      return el('article', { className: 'day' }, el('h3', { textContent: d.label }), right);
     }));
   }
 
@@ -227,11 +260,11 @@
 
   function show(i) {
     const w = D.weeks[i];
-    drawTiles(w); drawBrief(w); drawProjects(w); drawPeople(w); drawDetails(w);
+    drawTiles(w); drawBrief(w); drawDays(w); drawProjects(w); drawPeople(w); drawDetails(w);
   }
 
   function start() {
-    $('foot').textContent = D.generated ? 'Built automatically from ESS and GitHub on ' + new Date(D.generated).toLocaleString() + '. Nothing here is typed in by hand.' : '';
+    $('foot').textContent = D.generated ? 'Updated automatically every weekday from ESS and GitHub. Last built ' + new Date(D.generated).toLocaleString() + '. Nothing here is typed in by hand.' : '';
     if (!D.weeks.length) {
       $('lede').textContent = 'No weeks yet. Run the weekly update, then reload.';
       $('tiles').replaceChildren(el('div', { className: 'empty', textContent: 'No report data has been published yet.' }));
@@ -239,7 +272,7 @@
     }
     D.weeks = D.weeks.slice().sort((a, b) => (a.week_start < b.week_start ? 1 : -1));
     const sel = $('week');
-    sel.replaceChildren(...D.weeks.map((w, i) => new Option('Week of ' + fmtDate(w.week_start), i)));
+    sel.replaceChildren(...D.weeks.map((w, i) => new Option(fmtDate(w.week_start) + ' to ' + fmtDate(w.week_end), i)));
     sel.onchange = () => show(Number(sel.value));
     drawTrend();
     show(0);
