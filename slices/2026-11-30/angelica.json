@@ -1,0 +1,34 @@
+{
+ "day_totals": {
+  "2026-12-02": 9.0
+ },
+ "fetched_at": "2026-12-03T10:35:15Z",
+ "person": "angelica",
+ "rows": [
+  {
+   "area": "",
+   "category": "other testing",
+   "date": "2026-12-02",
+   "description": "",
+   "hours": 7.0,
+   "project": "OTis Company",
+   "ticket": "",
+   "title": "",
+   "type": "Testing"
+  },
+  {
+   "area": "",
+   "category": "other testing",
+   "date": "2026-12-02",
+   "description": "",
+   "hours": 2.0,
+   "project": "Osusume!Sapporo!",
+   "ticket": "",
+   "title": "",
+   "type": "Testing"
+  }
+ ],
+ "through": "2026-12-03",
+ "week_end": "2026-12-04",
+ "week_start": "2026-11-30"
+}

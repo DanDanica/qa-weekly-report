@@ -1,0 +1,68 @@
+{
+ "day_totals": {
+  "2026-12-01": 9.0,
+  "2026-12-02": 9.0
+ },
+ "fetched_at": "2026-12-03T10:46:33Z",
+ "person": "danica",
+ "rows": [
+  {
+   "area": "",
+   "category": "testing and ticket creation",
+   "date": "2026-12-01",
+   "description": "",
+   "hours": 1.0,
+   "project": "CAEA",
+   "ticket": "",
+   "title": "",
+   "type": "Testing"
+  },
+  {
+   "area": "",
+   "category": "other testing",
+   "date": "2026-12-01",
+   "description": "",
+   "hours": 7.0,
+   "project": "CAEA",
+   "ticket": "",
+   "title": "",
+   "type": "Testing"
+  },
+  {
+   "area": "",
+   "category": "other testing",
+   "date": "2026-12-01",
+   "description": "",
+   "hours": 1.0,
+   "project": "OmniScore",
+   "ticket": "",
+   "title": "",
+   "type": "Testing"
+  },
+  {
+   "area": "",
+   "category": "other testing",
+   "date": "2026-12-02",
+   "description": "",
+   "hours": 8.0,
+   "project": "OmniScore",
+   "ticket": "",
+   "title": "",
+   "type": "Testing"
+  },
+  {
+   "area": "",
+   "category": "other testing",
+   "date": "2026-12-02",
+   "description": "",
+   "hours": 1.0,
+   "project": "CAEA",
+   "ticket": "",
+   "title": "",
+   "type": "Testing"
+  }
+ ],
+ "through": "2026-12-03",
+ "week_end": "2026-12-04",
+ "week_start": "2026-11-30"
+}

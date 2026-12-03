@@ -1,0 +1,202 @@
+{
+ "day_totals": {
+  "2026-11-23": 9.5,
+  "2026-11-24": 9.0,
+  "2026-11-25": 10.5,
+  "2026-11-26": 9.0,
+  "2026-11-27": 9.0
+ },
+ "fetched_at": "2026-11-27T10:55:30Z",
+ "person": "danica",
+ "rows": [
+  {
+   "area": "",
+   "category": "upgrade testing",
+   "date": "2026-11-23",
+   "description": "",
+   "hours": 3.0,
+   "project": "EVO",
+   "ticket": "",
+   "title": "",
+   "type": "Testing"
+  },
+  {
+   "area": "",
+   "category": "testing and ticket creation",
+   "date": "2026-11-23",
+   "description": "",
+   "hours": 1.0,
+   "project": "Osusume!Sapporo!",
+   "ticket": "",
+   "title": "",
+   "type": "Testing"
+  },
+  {
+   "area": "",
+   "category": "bug-fix confirmation",
+   "date": "2026-11-23",
+   "description": "",
+   "hours": 0.5,
+   "project": "Osusume!Sapporo!",
+   "ticket": "",
+   "title": "",
+   "type": "Testing"
+  },
+  {
+   "area": "",
+   "category": "testing and ticket creation",
+   "date": "2026-11-23",
+   "description": "",
+   "hours": 4.5,
+   "project": "CAEA",
+   "ticket": "",
+   "title": "",
+   "type": "Testing"
+  },
+  {
+   "area": "",
+   "category": "documentation",
+   "date": "2026-11-23",
+   "description": "",
+   "hours": 0.5,
+   "project": "CAEA",
+   "ticket": "",
+   "title": "",
+   "type": "Documentation"
+  },
+  {
+   "area": "",
+   "category": "bug-fix confirmation",
+   "date": "2026-11-24",
+   "description": "",
+   "hours": 1.5,
+   "project": "Osusume!Sapporo!",
+   "ticket": "",
+   "title": "",
+   "type": "Testing"
+  },
+  {
+   "area": "",
+   "category": "testing and ticket creation",
+   "date": "2026-11-24",
+   "description": "",
+   "hours": 3.5,
+   "project": "CAEA",
+   "ticket": "",
+   "title": "",
+   "type": "Testing"
+  },
+  {
+   "area": "",
+   "category": "bug-fix confirmation",
+   "date": "2026-11-24",
+   "description": "",
+   "hours": 4.0,
+   "project": "CAEA",
+   "ticket": "",
+   "title": "",
+   "type": "Testing"
+  },
+  {
+   "area": "",
+   "category": "bug-fix confirmation",
+   "date": "2026-11-25",
+   "description": "",
+   "hours": 4.0,
+   "project": "Osusume!Sapporo!",
+   "ticket": "",
+   "title": "",
+   "type": "Testing"
+  },
+  {
+   "area": "",
+   "category": "ticket follow-up and discussion",
+   "date": "2026-11-25",
+   "description": "",
+   "hours": 1.0,
+   "project": "Osusume!Sapporo!",
+   "ticket": "",
+   "title": "",
+   "type": "Testing"
+  },
+  {
+   "area": "",
+   "category": "testing and ticket creation",
+   "date": "2026-11-25",
+   "description": "",
+   "hours": 2.0,
+   "project": "CAEA",
+   "ticket": "",
+   "title": "",
+   "type": "Testing"
+  },
+  {
+   "area": "",
+   "category": "bug-fix confirmation",
+   "date": "2026-11-25",
+   "description": "",
+   "hours": 2.0,
+   "project": "CAEA",
+   "ticket": "",
+   "title": "",
+   "type": "Testing"
+  },
+  {
+   "area": "",
+   "category": "deployment testing",
+   "date": "2026-11-25",
+   "description": "",
+   "hours": 1.5,
+   "project": "Osusume!Sapporo!",
+   "ticket": "",
+   "title": "",
+   "type": "Testing"
+  },
+  {
+   "area": "",
+   "category": "deployment testing",
+   "date": "2026-11-26",
+   "description": "",
+   "hours": 9.0,
+   "project": "Maa2",
+   "ticket": "",
+   "title": "",
+   "type": "Testing"
+  },
+  {
+   "area": "",
+   "category": "testing and ticket creation",
+   "date": "2026-11-27",
+   "description": "",
+   "hours": 2.5,
+   "project": "CAEA",
+   "ticket": "",
+   "title": "",
+   "type": "Testing"
+  },
+  {
+   "area": "",
+   "category": "bug-fix confirmation",
+   "date": "2026-11-27",
+   "description": "",
+   "hours": 4.5,
+   "project": "CAEA",
+   "ticket": "",
+   "title": "",
+   "type": "Testing"
+  },
+  {
+   "area": "",
+   "category": "other testing",
+   "date": "2026-11-27",
+   "description": "",
+   "hours": 2.0,
+   "project": "OmniScore",
+   "ticket": "",
+   "title": "",
+   "type": "Testing"
+  }
+ ],
+ "week_end": "2026-11-27",
+ "week_start": "2026-11-23"
+}

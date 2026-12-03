@@ -1,0 +1,31 @@
+{
+ "fetched_at": "2026-12-03T10:57:11Z",
+ "person": "angelica",
+ "sections": [
+  {
+   "daily": {
+    "2026-11-23": {
+     "Bugs opened": 3
+    },
+    "2026-11-25": {
+     "Bugs opened": 1,
+     "Bugs verified": 2
+    }
+   },
+   "metrics": {
+    "Bugs opened": 4,
+    "Bugs verified": 2,
+    "Comments": 11,
+    "Commits": 0,
+    "Issues closed (involved)": 10,
+    "Issues opened": 4,
+    "PR reviews": 0,
+    "PRs merged": 0,
+    "PRs opened": 0
+   },
+   "note": "",
+   "title": "Osusume"
+  }
+ ],
+ "week_start": "2026-11-23"
+}

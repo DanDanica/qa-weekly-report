@@ -1,0 +1,66 @@
+{
+ "fetched_at": "2026-12-03T10:57:11Z",
+ "person": "danica",
+ "sections": [
+  {
+   "daily": {
+    "2026-11-23": {
+     "Bugs opened": 1,
+     "Bugs verified": 1
+    },
+    "2026-11-24": {
+     "Bugs verified": 1
+    },
+    "2026-11-25": {
+     "Bugs verified": 6
+    }
+   },
+   "metrics": {
+    "Bugs opened": 1,
+    "Bugs verified": 8,
+    "Comments": 7,
+    "Commits": 0,
+    "Issues closed (involved)": 13,
+    "Issues opened": 1,
+    "PR reviews": 0,
+    "PRs merged": 0,
+    "PRs opened": 0
+   },
+   "note": "",
+   "title": "Osusume"
+  },
+  {
+   "daily": {
+    "2026-11-23": {
+     "Bugs opened": 8
+    },
+    "2026-11-24": {
+     "Bugs opened": 4,
+     "Bugs verified": 2
+    },
+    "2026-11-25": {
+     "Bugs opened": 3,
+     "Bugs verified": 2
+    },
+    "2026-11-27": {
+     "Bugs opened": 3,
+     "Bugs verified": 7
+    }
+   },
+   "metrics": {
+    "Bugs opened": 18,
+    "Bugs verified": 11,
+    "Comments": 12,
+    "Commits": 0,
+    "Issues closed (involved)": 14,
+    "Issues opened": 18,
+    "PR reviews": 0,
+    "PRs merged": 0,
+    "PRs opened": 0
+   },
+   "note": "",
+   "title": "CAEA"
+  }
+ ],
+ "week_start": "2026-11-23"
+}
