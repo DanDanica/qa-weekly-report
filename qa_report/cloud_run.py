@@ -35,7 +35,7 @@ def main(argv=None):
     failed, done = [], []
     for pk in cfg["people"]:
         email, pw = os.environ.get(f"ESS_EMAIL_{pk.upper()}", ""), os.environ.get(f"ESS_PASSWORD_{pk.upper()}", "")
-        if not (base and email and pw):
+        if not (base and email and pw) or "replace" in (email + pw).lower():      # empty or still a placeholder
             print(f"{pk}: no ESS login set up here, skipped")
             continue
         try:
