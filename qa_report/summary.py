@@ -7,7 +7,7 @@ The same data always gives the same text. There are two levels:
            reports/<monday>.md only, never published.
 """
 import json
-from datetime import datetime, timedelta
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 import re
 
@@ -257,7 +257,8 @@ def summarize(cfg, week_start, ess_by_person, prev_by_person=None, gh=None, gh_d
             f"({_h(round(testing, 2))} testing, {round(testing / hours * 100) if hours else 0}%) "
             f"across {len(projects)} project{'s' if len(projects) != 1 else ''}.")
     through = max((e.get("through") or e["week_end"]) for e in have.values())
-    in_progress = through < week_end                                          # data read before the week's Friday
+    today = datetime.now(timezone(timedelta(hours=cfg.get("timezone_offset_hours", 8)))).strftime("%Y-%m-%d")
+    in_progress = through < week_end or today <= week_end                     # not over until Friday has ended
     if in_progress:
         head += f" The week is still in progress (updated through {_date(through)})."
     elif prev_by_person:
