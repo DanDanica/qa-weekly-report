@@ -1,0 +1,115 @@
+{
+ "day_totals": {
+  "2026-11-23": 9.0,
+  "2026-11-24": 9.0,
+  "2026-11-25": 9.0,
+  "2026-11-26": 9.0,
+  "2026-11-27": 9.0
+ },
+ "fetched_at": "2026-12-04T06:59:12Z",
+ "person": "angelica",
+ "rows": [
+  {
+   "area": "",
+   "category": "testing and ticket creation",
+   "date": "2026-11-23",
+   "description": "",
+   "hours": 9.0,
+   "project": "Osusume!Sapporo!",
+   "ticket": "",
+   "title": "",
+   "type": "Testing"
+  },
+  {
+   "area": "",
+   "category": "other testing",
+   "date": "2026-11-24",
+   "description": "",
+   "hours": 7.0,
+   "project": "CAEA",
+   "ticket": "",
+   "title": "",
+   "type": "Testing"
+  },
+  {
+   "area": "",
+   "category": "bug-fix confirmation",
+   "date": "2026-11-24",
+   "description": "",
+   "hours": 2.0,
+   "project": "Osusume!Sapporo!",
+   "ticket": "",
+   "title": "",
+   "type": "Testing"
+  },
+  {
+   "area": "",
+   "category": "other testing",
+   "date": "2026-11-25",
+   "description": "",
+   "hours": 3.0,
+   "project": "CAEA",
+   "ticket": "",
+   "title": "",
+   "type": "Testing"
+  },
+  {
+   "area": "",
+   "category": "testing and ticket creation",
+   "date": "2026-11-25",
+   "description": "",
+   "hours": 4.0,
+   "project": "Osusume!Sapporo!",
+   "ticket": "",
+   "title": "",
+   "type": "Testing"
+  },
+  {
+   "area": "",
+   "category": "other testing",
+   "date": "2026-11-25",
+   "description": "",
+   "hours": 2.0,
+   "project": "Maa2",
+   "ticket": "",
+   "title": "",
+   "type": "Testing"
+  },
+  {
+   "area": "",
+   "category": "other testing",
+   "date": "2026-11-26",
+   "description": "",
+   "hours": 7.0,
+   "project": "Maa2",
+   "ticket": "",
+   "title": "",
+   "type": "Testing"
+  },
+  {
+   "area": "",
+   "category": "other testing",
+   "date": "2026-11-26",
+   "description": "",
+   "hours": 2.0,
+   "project": "Maa2",
+   "ticket": "",
+   "title": "",
+   "type": "Testing"
+  },
+  {
+   "area": "",
+   "category": "testing and ticket creation",
+   "date": "2026-11-27",
+   "description": "",
+   "hours": 9.0,
+   "project": "Osusume!Sapporo!",
+   "ticket": "",
+   "title": "",
+   "type": "Testing"
+  }
+ ],
+ "through": "2026-11-29",
+ "week_end": "2026-11-27",
+ "week_start": "2026-11-23"
+}
