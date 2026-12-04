@@ -2,9 +2,10 @@
  "day_totals": {
   "2026-12-01": 9.0,
   "2026-12-02": 9.0,
-  "2026-12-03": 9.0
+  "2026-12-03": 9.0,
+  "2026-12-04": 9.0
  },
- "fetched_at": "2026-12-04T06:56:04Z",
+ "fetched_at": "2026-12-04T11:09:37Z",
  "person": "danica",
  "rows": [
   {
@@ -90,6 +91,28 @@
    "date": "2026-12-03",
    "description": "",
    "hours": 1.0,
+   "project": "CAEA",
+   "ticket": "",
+   "title": "",
+   "type": "Testing"
+  },
+  {
+   "area": "",
+   "category": "bug-fix confirmation",
+   "date": "2026-12-04",
+   "description": "",
+   "hours": 2.0,
+   "project": "CAEA",
+   "ticket": "",
+   "title": "",
+   "type": "Testing"
+  },
+  {
+   "area": "",
+   "category": "other testing",
+   "date": "2026-12-04",
+   "description": "",
+   "hours": 7.0,
    "project": "CAEA",
    "ticket": "",
    "title": "",

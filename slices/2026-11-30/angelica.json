@@ -1,8 +1,10 @@
 {
  "day_totals": {
-  "2026-12-02": 9.0
+  "2026-12-02": 9.0,
+  "2026-12-03": 9.0,
+  "2026-12-04": 9.0
  },
- "fetched_at": "2026-12-04T06:55:54Z",
+ "fetched_at": "2026-12-04T11:09:28Z",
  "person": "angelica",
  "rows": [
   {
@@ -23,6 +25,72 @@
    "description": "",
    "hours": 2.0,
    "project": "Osusume!Sapporo!",
+   "ticket": "",
+   "title": "",
+   "type": "Testing"
+  },
+  {
+   "area": "",
+   "category": "other testing",
+   "date": "2026-12-03",
+   "description": "",
+   "hours": 2.0,
+   "project": "Osusume!Sapporo!",
+   "ticket": "",
+   "title": "",
+   "type": "Testing"
+  },
+  {
+   "area": "",
+   "category": "other testing",
+   "date": "2026-12-03",
+   "description": "",
+   "hours": 4.0,
+   "project": "OTis Company",
+   "ticket": "",
+   "title": "",
+   "type": "Testing"
+  },
+  {
+   "area": "",
+   "category": "other testing",
+   "date": "2026-12-03",
+   "description": "",
+   "hours": 3.0,
+   "project": "Maa2",
+   "ticket": "",
+   "title": "",
+   "type": "Testing"
+  },
+  {
+   "area": "",
+   "category": "other testing",
+   "date": "2026-12-04",
+   "description": "",
+   "hours": 2.0,
+   "project": "Osusume!Sapporo!",
+   "ticket": "",
+   "title": "",
+   "type": "Testing"
+  },
+  {
+   "area": "",
+   "category": "other testing",
+   "date": "2026-12-04",
+   "description": "",
+   "hours": 3.0,
+   "project": "Maa2",
+   "ticket": "",
+   "title": "",
+   "type": "Testing"
+  },
+  {
+   "area": "",
+   "category": "other testing",
+   "date": "2026-12-04",
+   "description": "",
+   "hours": 4.0,
+   "project": "Maa2",
    "ticket": "",
    "title": "",
    "type": "Testing"
