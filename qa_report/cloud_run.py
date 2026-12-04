@@ -50,7 +50,7 @@ def main(argv=None):
     github = {(week, pk): d for pk, d in github_slices(cfg, week, warnings.append).items()}
     for w in warnings:
         print(f"warning: {w}", file=sys.stderr)
-    slices = my_slices(cfg, 0)
+    slices = my_slices(cfg, 12)      # whatever this run read (the ess/ folder here is fresh)
     write_site(cfg, args.repo, slices, github)
     print(f"Rebuilt data.js ({len(slices)} slice file(s), GitHub numbers for {len(github)} person(s)).")
     if failed:

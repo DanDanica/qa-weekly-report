@@ -7,6 +7,10 @@ on:
     - cron: "17 12 * * 1-5"
     - cron: "23 1 * * 6"
   workflow_dispatch:
+    inputs:
+      week_start:
+        description: "Optional: a Monday (YYYY-MM-DD) to rebuild an earlier week. Leave empty for this week."
+        required: false
 
 permissions:
   contents: write     # save the new numbers in this repo
@@ -41,9 +45,10 @@ jobs:
           ESS_EMAIL_ANGELICA: ${{ secrets.ESS_EMAIL_ANGELICA }}
           ESS_PASSWORD_ANGELICA: ${{ secrets.ESS_PASSWORD_ANGELICA }}
           GITHUB_TOKEN: ${{ secrets.GH_READ_TOKEN }}
+          WEEK_START: ${{ inputs.week_start }}
         run: |
           printf '%s' "$QA_CONFIG_JSON" > config.json
-          python -m qa_report.cloud_run
+          python -m qa_report.cloud_run ${WEEK_START:+--week-start "$WEEK_START"}
           rm -rf ess config.json        # private entries never leave this run
 
       - name: Save and publish
