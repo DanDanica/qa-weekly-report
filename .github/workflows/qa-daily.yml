@@ -1,11 +1,11 @@
 name: QA daily update
 
-# Runs by itself: weekdays 8 pm Manila time (12:00 UTC) and Saturday 9 am (01:00 UTC) for late entries.
+# Runs by itself: weekdays 8 pm Manila time (12:17 UTC) and Saturday 9 am (01:23 UTC) for late entries.
 # It can also be started by hand from the Actions tab.
 on:
   schedule:
-    - cron: "0 12 * * 1-5"
-    - cron: "0 1 * * 6"
+    - cron: "17 12 * * 1-5"
+    - cron: "23 1 * * 6"
   workflow_dispatch:
 
 permissions:
