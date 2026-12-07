@@ -1,0 +1,34 @@
+{
+ "day_totals": {
+  "2026-12-07": 1.0
+ },
+ "fetched_at": "2026-12-07T09:45:24Z",
+ "person": "danica",
+ "rows": [
+  {
+   "area": "",
+   "category": "meetings",
+   "date": "2026-12-07",
+   "description": "",
+   "hours": 0.75,
+   "project": "CAEA",
+   "ticket": "",
+   "title": "",
+   "type": "Communication"
+  },
+  {
+   "area": "",
+   "category": "meetings",
+   "date": "2026-12-07",
+   "description": "",
+   "hours": 0.25,
+   "project": "Osusume!Sapporo!",
+   "ticket": "",
+   "title": "",
+   "type": "Communication"
+  }
+ ],
+ "through": "2026-12-07",
+ "week_end": "2026-12-11",
+ "week_start": "2026-12-07"
+}
