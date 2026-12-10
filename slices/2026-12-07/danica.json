@@ -2,9 +2,10 @@
  "day_totals": {
   "2026-12-07": 9.0,
   "2026-12-08": 11.0,
-  "2026-12-09": 11.0
+  "2026-12-09": 11.0,
+  "2026-12-10": 11.0
  },
- "fetched_at": "2026-12-10T12:00:19Z",
+ "fetched_at": "2026-12-10T19:35:17Z",
  "person": "danica",
  "rows": [
   {
@@ -127,9 +128,42 @@
    "ticket": "",
    "title": "",
    "type": "Testing"
+  },
+  {
+   "area": "",
+   "category": "bug-fix confirmation",
+   "date": "2026-12-10",
+   "description": "",
+   "hours": 4.0,
+   "project": "CAEA",
+   "ticket": "",
+   "title": "",
+   "type": "Testing"
+  },
+  {
+   "area": "",
+   "category": "bug-fix confirmation",
+   "date": "2026-12-10",
+   "description": "",
+   "hours": 6.5,
+   "project": "OmniScore",
+   "ticket": "",
+   "title": "",
+   "type": "Testing"
+  },
+  {
+   "area": "",
+   "category": "ticket follow-up and discussion",
+   "date": "2026-12-10",
+   "description": "",
+   "hours": 0.5,
+   "project": "OmniScore",
+   "ticket": "",
+   "title": "",
+   "type": "Testing"
   }
  ],
- "through": "2026-12-10",
+ "through": "2026-12-11",
  "week_end": "2026-12-11",
  "week_start": "2026-12-07"
 }
