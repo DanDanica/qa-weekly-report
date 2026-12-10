@@ -1,9 +1,10 @@
 {
  "day_totals": {
   "2026-12-07": 9.0,
-  "2026-12-08": 11.0
+  "2026-12-08": 11.0,
+  "2026-12-09": 11.0
  },
- "fetched_at": "2026-12-09T12:41:21Z",
+ "fetched_at": "2026-12-10T04:05:08Z",
  "person": "danica",
  "rows": [
   {
@@ -104,9 +105,31 @@
    "ticket": "",
    "title": "",
    "type": "Testing"
+  },
+  {
+   "area": "",
+   "category": "ticket follow-up and discussion",
+   "date": "2026-12-09",
+   "description": "",
+   "hours": 4.0,
+   "project": "CAEA",
+   "ticket": "",
+   "title": "",
+   "type": "Testing"
+  },
+  {
+   "area": "",
+   "category": "other testing",
+   "date": "2026-12-09",
+   "description": "",
+   "hours": 7.0,
+   "project": "CAEA",
+   "ticket": "",
+   "title": "",
+   "type": "Testing"
   }
  ],
- "through": "2026-12-09",
+ "through": "2026-12-10",
  "week_end": "2026-12-11",
  "week_start": "2026-12-07"
 }
