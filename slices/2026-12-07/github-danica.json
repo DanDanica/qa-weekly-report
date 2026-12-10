@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-08T12:07:50Z",
+ "fetched_at": "2026-12-10T12:08:14Z",
  "person": "danica",
  "sections": [
   {
@@ -13,14 +13,17 @@
      "Bugs opened": 2,
      "Bugs verified": 5,
      "Other tickets": 1
+    },
+    "2026-12-10": {
+     "Bugs verified": 1
     }
    },
    "metrics": {
     "Bugs opened": 4,
-    "Bugs verified": 7,
-    "Comments": 8,
+    "Bugs verified": 8,
+    "Comments": 15,
     "Commits": 0,
-    "Issues closed (involved)": 8,
+    "Issues closed (involved)": 21,
     "Issues opened": 6,
     "PR reviews": 0,
     "PRs merged": 0,
@@ -28,6 +31,26 @@
    },
    "note": "",
    "title": "CAEA"
+  },
+  {
+   "daily": {
+    "2026-12-10": {
+     "Bugs verified": 3
+    }
+   },
+   "metrics": {
+    "Bugs opened": 0,
+    "Bugs verified": 3,
+    "Comments": 10,
+    "Commits": 0,
+    "Issues closed (involved)": 9,
+    "Issues opened": 0,
+    "PR reviews": 0,
+    "PRs merged": 0,
+    "PRs opened": 0
+   },
+   "note": "",
+   "title": "OmniScore"
   }
  ],
  "week_start": "2026-12-07"
