@@ -1,9 +1,57 @@
 {
- "day_totals": {},
- "fetched_at": "2026-12-14T15:33:47Z",
+ "day_totals": {
+  "2026-12-14": 9.0,
+  "2026-12-15": 9.0
+ },
+ "fetched_at": "2026-12-15T20:16:48Z",
  "person": "angelica",
- "rows": [],
- "through": "2026-12-14",
+ "rows": [
+  {
+   "area": "",
+   "category": "other testing",
+   "date": "2026-12-14",
+   "description": "",
+   "hours": 2.0,
+   "project": "Osusume!Sapporo!",
+   "ticket": "",
+   "title": "",
+   "type": "Testing"
+  },
+  {
+   "area": "",
+   "category": "other testing",
+   "date": "2026-12-14",
+   "description": "",
+   "hours": 7.0,
+   "project": "Maa2",
+   "ticket": "",
+   "title": "",
+   "type": "Testing"
+  },
+  {
+   "area": "",
+   "category": "other testing",
+   "date": "2026-12-15",
+   "description": "",
+   "hours": 2.0,
+   "project": "Osusume!Sapporo!",
+   "ticket": "",
+   "title": "",
+   "type": "Testing"
+  },
+  {
+   "area": "",
+   "category": "other testing",
+   "date": "2026-12-15",
+   "description": "",
+   "hours": 7.0,
+   "project": "Maa2",
+   "ticket": "",
+   "title": "",
+   "type": "Testing"
+  }
+ ],
+ "through": "2026-12-16",
  "week_end": "2026-12-18",
  "week_start": "2026-12-14"
 }
