@@ -3,9 +3,10 @@
   "2026-12-14": 9.0,
   "2026-12-15": 9.0,
   "2026-12-16": 9.0,
-  "2026-12-17": 9.0
+  "2026-12-17": 9.0,
+  "2026-12-18": 9.0
  },
- "fetched_at": "2026-12-18T06:30:13Z",
+ "fetched_at": "2026-12-18T13:48:03Z",
  "person": "danica",
  "rows": [
   {
@@ -113,6 +114,28 @@
    "date": "2026-12-17",
    "description": "",
    "hours": 3.0,
+   "project": "EVO",
+   "ticket": "",
+   "title": "",
+   "type": "Testing"
+  },
+  {
+   "area": "",
+   "category": "testing and ticket creation",
+   "date": "2026-12-18",
+   "description": "",
+   "hours": 7.5,
+   "project": "EVO",
+   "ticket": "",
+   "title": "",
+   "type": "Testing"
+  },
+  {
+   "area": "",
+   "category": "bug-fix confirmation",
+   "date": "2026-12-18",
+   "description": "",
+   "hours": 1.5,
    "project": "EVO",
    "ticket": "",
    "title": "",
