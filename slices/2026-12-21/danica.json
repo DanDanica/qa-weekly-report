@@ -1,9 +1,67 @@
 {
- "day_totals": {},
- "fetched_at": "2026-12-21T07:11:47Z",
+ "day_totals": {
+  "2026-12-21": 9.0
+ },
+ "fetched_at": "2026-12-21T17:51:49Z",
  "person": "danica",
- "rows": [],
- "through": "2026-12-21",
+ "rows": [
+  {
+   "area": "",
+   "category": "meetings",
+   "date": "2026-12-21",
+   "description": "",
+   "hours": 0.75,
+   "project": "OTis Company",
+   "ticket": "",
+   "title": "",
+   "type": "Communication"
+  },
+  {
+   "area": "",
+   "category": "communication work",
+   "date": "2026-12-21",
+   "description": "",
+   "hours": 1.25,
+   "project": "Osusume!Sapporo!",
+   "ticket": "",
+   "title": "",
+   "type": "Communication"
+  },
+  {
+   "area": "",
+   "category": "testing and ticket creation",
+   "date": "2026-12-21",
+   "description": "",
+   "hours": 3.5,
+   "project": "CAEA",
+   "ticket": "",
+   "title": "",
+   "type": "Testing"
+  },
+  {
+   "area": "",
+   "category": "bug-fix confirmation",
+   "date": "2026-12-21",
+   "description": "",
+   "hours": 1.5,
+   "project": "CAEA",
+   "ticket": "",
+   "title": "",
+   "type": "Testing"
+  },
+  {
+   "area": "",
+   "category": "testing and ticket creation",
+   "date": "2026-12-21",
+   "description": "",
+   "hours": 2.0,
+   "project": "Osusume!Sapporo!",
+   "ticket": "",
+   "title": "",
+   "type": "Testing"
+  }
+ ],
+ "through": "2026-12-22",
  "week_end": "2026-12-25",
  "week_start": "2026-12-21"
 }
