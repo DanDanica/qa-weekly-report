@@ -1,9 +1,10 @@
 {
  "day_totals": {
   "2026-12-21": 9.0,
-  "2026-12-22": 9.0
+  "2026-12-22": 9.0,
+  "2026-12-23": 9.0
  },
- "fetched_at": "2026-12-23T12:00:19Z",
+ "fetched_at": "2026-12-23T15:44:59Z",
  "person": "danica",
  "rows": [
   {
@@ -81,7 +82,29 @@
    "project": "CAEA",
    "ticket": "",
    "title": "",
-   "type": "Communication"
+   "type": "Testing"
+  },
+  {
+   "area": "",
+   "category": "testing and ticket creation",
+   "date": "2026-12-23",
+   "description": "",
+   "hours": 2.0,
+   "project": "CAEA",
+   "ticket": "",
+   "title": "",
+   "type": "Testing"
+  },
+  {
+   "area": "",
+   "category": "bug-fix confirmation",
+   "date": "2026-12-23",
+   "description": "",
+   "hours": 7.0,
+   "project": "CAEA",
+   "ticket": "",
+   "title": "",
+   "type": "Testing"
   }
  ],
  "through": "2026-12-23",
