@@ -1,0 +1,23 @@
+{
+ "day_totals": {
+  "2026-12-28": 0.5
+ },
+ "fetched_at": "2026-12-28T07:59:40Z",
+ "person": "danica",
+ "rows": [
+  {
+   "area": "",
+   "category": "meetings",
+   "date": "2026-12-28",
+   "description": "",
+   "hours": 0.5,
+   "project": "OTis Company",
+   "ticket": "",
+   "title": "",
+   "type": "Communication"
+  }
+ ],
+ "through": "2026-12-28",
+ "week_end": "2027-01-01",
+ "week_start": "2026-12-28"
+}
