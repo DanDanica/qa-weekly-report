@@ -1,0 +1,27 @@
+{
+ "fetched_at": "2026-12-31T12:07:22Z",
+ "person": "danica",
+ "sections": [
+  {
+   "daily": {
+    "2026-12-28": {
+     "Other tickets": 1
+    }
+   },
+   "metrics": {
+    "Bugs opened": 0,
+    "Bugs verified": 0,
+    "Comments": 1,
+    "Commits": 0,
+    "Issues closed (involved)": 1,
+    "Issues opened": 1,
+    "PR reviews": 0,
+    "PRs merged": 0,
+    "PRs opened": 0
+   },
+   "note": "",
+   "title": "Osusume"
+  }
+ ],
+ "week_start": "2026-12-28"
+}
