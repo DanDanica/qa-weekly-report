@@ -2,7 +2,7 @@
  "day_totals": {
   "2026-12-28": 0.5
  },
- "fetched_at": "2026-12-31T12:00:19Z",
+ "fetched_at": "2026-12-31T16:19:57Z",
  "person": "danica",
  "rows": [
   {
@@ -17,7 +17,7 @@
    "type": "Communication"
   }
  ],
- "through": "2026-12-31",
+ "through": "2027-01-01",
  "week_end": "2027-01-01",
  "week_start": "2026-12-28"
 }
